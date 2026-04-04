@@ -9,7 +9,7 @@ const ViewHouse = () => {
   const [error, setError] = useState('')
 
   useEffect(()=>{
-    axios.get(`https://serverlogin-83p8.onrender.com/house`)
+    axios.get(`https://serverlogin-1.onrender.com/house`)
     .then((res)=> sethouses(res.data))
     .catch((err)=>{
       setError(err.meassage)

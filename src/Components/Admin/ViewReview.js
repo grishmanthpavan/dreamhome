@@ -6,7 +6,7 @@ const ViewReview = () => {
     const{id} = useParams()
     const[reviews, setReviews] = useState([])
     useEffect(()=>{
-        axios.get(`https://serverlogin-83p8.onrender.com/reviews`)
+        axios.get(`https://serverlogin-1.onrender.com/reviews`)
         .then((res)=>{     
             const filter = res.data.filter(
         (review)=> String (review.houseId) === String(id))

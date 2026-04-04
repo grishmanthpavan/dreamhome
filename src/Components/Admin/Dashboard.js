@@ -10,7 +10,7 @@ const Dashboard = () => {
   const navigate = useNavigate()
 
  useEffect(() => {
-  axios.get(`https://serverlogin-83p8.onrender.com/dashboard`,{
+  axios.get(`https://serverlogin-1.onrender.com/dashboard`,{
     headers:{
       'x-auth-token' : token
     }
