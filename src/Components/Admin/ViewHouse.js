@@ -9,7 +9,7 @@ const ViewHouse = () => {
   const [error, setError] = useState('')
 
   useEffect(()=>{
-    axios.get(`https://serverlogin-1.onrender.com/house`)
+    axios.get(`https://houseserver.onrender.com/house`)
     .then((res)=> sethouses(res.data))
     .catch((err)=>{
       setError(err.meassage)
@@ -18,14 +18,14 @@ const ViewHouse = () => {
   })
 
     const deleteHouse = (pid)=>{
-      axios.delete(`https://serverlogin-83p8.onrender.com/house/${pid}`)
+      axios.delete(`https://houseserver.onrender.com/house/${pid}`)
       .then(() => alert('House Deleted'))
       .catch((err)=> console.log(err)
       )
      }
 
      const getOneRecord = (pid) =>{
-      axios.get(`https://serverlogin-83p8.onrender.com/house/${pid}`)
+      axios.get(`https://houseserver.onrender.com/house/${pid}`)
       .then((res)=> sethouse(res.data))
       .catch((err)=> console.log(err)
       )
@@ -37,7 +37,7 @@ const ViewHouse = () => {
      const submithandler = (e) =>{
       e.preventDefault()
 
-      axios.put(`https://serverlogin-83p8.onrender.com/house/${house.id}`, house)
+      axios.put(`https://houseserver.onrender.com/house/${house.id}`, house)
       .then(()=> alert ('House updated'))
       .catch((err)=> console.log(err))
      }

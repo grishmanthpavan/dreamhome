@@ -9,7 +9,7 @@ const AddHouse = () => {
   const submithandler = (e)=>{
    e.preventDefault()
    console.log(house);
-   axios.post(`https://serverlogin-1.onrender.com/house`, house)
+   axios.post(`https://houseserver.onrender.com/house`, house)
        .then(()=> alert('New house added'))
       .catch((err)=>{
         console.log(err);

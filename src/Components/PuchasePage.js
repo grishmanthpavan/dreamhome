@@ -14,7 +14,7 @@ const PurchasePage = () => {
 
     if (!id) return;
 
-    axios.get(`https://serverlogin-1.onrender.com/house/${id}`)
+    axios.get(`https://houseserver.onrender.com/house/${id}`)
       .then((res) => {
         setHouse(res.data);
       })

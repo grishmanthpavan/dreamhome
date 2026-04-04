@@ -6,7 +6,7 @@ const ViewBookings = () => {
   const{id} = useParams()
   const[bookings, setBookings] = useState([])
   useEffect(()=>{
-    axios.get(`https://serverlogin-1.onrender.com/booking/`)
+    axios.get(`https://houseserver.onrender.com/booking/`)
     .then((res)=>{
       setBookings(res.data)
     })
